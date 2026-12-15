@@ -1,8 +1,8 @@
 {
   "aggregate_managed_risk_pct": 0.0,
-  "ask": 3716.34,
-  "bid": 3716.19,
-  "captured_at": "2026-12-15T18:41:23.650716+00:00",
+  "ask": 3715.36,
+  "bid": 3715.21,
+  "captured_at": "2026-12-15T18:43:32.648732+00:00",
   "connected": true,
   "demo": true,
   "hedging": true,
@@ -19,7 +19,7 @@
   "managed_position_count": 0,
   "managed_positions": [],
   "schema_version": 2,
-  "server_time": "2026-12-15T18:41:23+00:00",
+  "server_time": "2026-12-15T18:43:32+00:00",
   "symbol": "XAUUSD",
   "trade_allowed": true,
   "unmanaged_symbol_exposure_count": 0
